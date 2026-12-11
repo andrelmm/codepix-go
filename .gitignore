@@ -1,0 +1,38 @@
+# Binaries and build output
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+dist/
+build/
+
+# Test coverage
+coverage/
+coverage.out
+coverage.html
+
+# Go workspace
+go.work
+go.work.sum
+
+# Environment
+.env
+.env.local
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Local databases / data
+*.db
+*.sqlite
+*.sqlite3
+
+# Postgres data volume (docker-compose)
+.pgdata/
